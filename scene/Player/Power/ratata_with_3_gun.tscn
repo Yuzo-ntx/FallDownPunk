@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://85qanqq5xb7s"]
 
-[ext_resource type="Script" uid="uid://nc8vj3ivh8kl" path="res://Script/ratata_with_3_gun.gd" id="1_lte1p"]
+[ext_resource type="Script" uid="uid://nc8vj3ivh8kl" path="res://Script/Player/Power/ratata_with_3_gun.gd" id="1_lte1p"]
 [ext_resource type="Texture2D" uid="uid://c6jto6hwajtkm" path="res://asset/Power-ups/bolt_bronze.png" id="2_lte1p"]
 [ext_resource type="Texture2D" uid="uid://bb0vv308opoj8" path="res://asset/Player_Power_Bar/g36.png" id="3_rg3ud"]
 [ext_resource type="Texture2D" uid="uid://dhblxg58n0gi3" path="res://asset/Player_Power_Bar/g39.png" id="4_vvnkh"]

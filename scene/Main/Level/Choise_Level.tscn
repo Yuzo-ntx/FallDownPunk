@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://d2xywqd0ohw18"]
 
-[ext_resource type="Script" uid="uid://wys8dd06178k" path="res://Script/choise_level.gd" id="1_c0m5c"]
+[ext_resource type="Script" uid="uid://wys8dd06178k" path="res://Script/Main/choise_level.gd" id="1_c0m5c"]
 [ext_resource type="Texture2D" uid="uid://ccwofggdmnutn" path="res://asset/Backgrounds/blue.png" id="2_burpu"]
 [ext_resource type="Texture2D" uid="uid://sh1vb3dv0g75" path="res://asset/Backgrounds/black.png" id="3_ad6ru"]
 [ext_resource type="Texture2D" uid="uid://pjan4u0fp8wx" path="res://asset/Backgrounds/darkPurple.png" id="4_6ksvr"]

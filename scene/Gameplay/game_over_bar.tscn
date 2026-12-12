@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bogpl0rpl5g5u"]
 
-[ext_resource type="Script" uid="uid://f33l6elyqegw" path="res://Script/game_over_bar.gd" id="1_sbad2"]
+[ext_resource type="Script" uid="uid://f33l6elyqegw" path="res://Script/Gameplay/game_over_bar.gd" id="1_sbad2"]
 [ext_resource type="Texture2D" uid="uid://c0qmfisa8yttg" path="res://GodotAssets/GUI/bannner/paper_banner_64x64.png" id="2_1p7b2"]
 [ext_resource type="FontFile" uid="uid://bxmsje0fjmcjc" path="res://asset/Old/kenvector_future.ttf" id="2_po3jm"]
 [ext_resource type="Texture2D" uid="uid://f7o3n4x0226v" path="res://GodotAssets/GUI/button/192X64_button/ red_button_normal_192x64.png" id="3_84v06"]

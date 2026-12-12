@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://d3uffi5i5prbf"]
 
-[ext_resource type="Script" uid="uid://btjobisb6tm1s" path="res://Script/Ratatata.gd" id="1_yhxkv"]
+[ext_resource type="Script" uid="uid://btjobisb6tm1s" path="res://Script/Player/Power/Ratatata.gd" id="1_yhxkv"]
 [ext_resource type="Texture2D" uid="uid://bvmq02ji0xg8h" path="res://asset/Power-ups/bold_silver.png" id="2_vpu4d"]
 [ext_resource type="Texture2D" uid="uid://bb0vv308opoj8" path="res://asset/Player_Power_Bar/g36.png" id="3_0qfmp"]
 [ext_resource type="Texture2D" uid="uid://dhblxg58n0gi3" path="res://asset/Player_Power_Bar/g39.png" id="4_3l5ud"]

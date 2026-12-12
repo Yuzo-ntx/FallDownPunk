@@ -33,6 +33,9 @@ window/stretch/mode="canvas_items"
 
 folder_colors={
 "res://Script/": "gray",
+"res://Script/Ennemie/": "red",
+"res://Script/Main/": "teal",
+"res://Script/Player/": "blue",
 "res://asset/": "purple",
 "res://asset/Backgrounds/": "purple",
 "res://asset/Old/": "gray",

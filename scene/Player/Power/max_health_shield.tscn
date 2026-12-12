@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://b2bmr8pl3rfht"]
 
-[ext_resource type="Script" uid="uid://bxq6udtl7qdr3" path="res://Script/max_health_shield.gd" id="1_252lr"]
+[ext_resource type="Script" uid="uid://bxq6udtl7qdr3" path="res://Script/Player/Power/max_health_shield.gd" id="1_252lr"]
 [ext_resource type="Texture2D" uid="uid://bll2ohfnq5kt1" path="res://asset/Power-ups/bolt_gold.png" id="2_252lr"]
 [ext_resource type="Texture2D" uid="uid://bb0vv308opoj8" path="res://asset/Player_Power_Bar/g36.png" id="3_ewpcq"]
 [ext_resource type="Texture2D" uid="uid://dhblxg58n0gi3" path="res://asset/Player_Power_Bar/g39.png" id="4_3vale"]

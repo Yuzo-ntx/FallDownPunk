@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cwgwk85rwrjwt"]
 
-[ext_resource type="Script" uid="uid://bn2gewiid22b8" path="res://Boss_Level1.gd" id="1_pxh1l"]
+[ext_resource type="Script" uid="uid://bn2gewiid22b8" path="res://Script/Ennemie/Boss/Boss_Level1.gd" id="1_pxh1l"]
 [ext_resource type="Texture2D" uid="uid://2k57bfflxh7d" path="res://asset/PunkSmoke/PNG/Explosion/explosion00.png" id="7_6rbug"]
 [ext_resource type="Texture2D" uid="uid://ivkttx7r6cce" path="res://asset/PunkSmoke/PNG/Black smoke/blackSmoke00.png" id="8_3cxpu"]
 [ext_resource type="Texture2D" uid="uid://q3dqnuph3ud7" path="res://asset/PunkSmoke/PNG/Explosion/explosion04.png" id="9_niwfn"]

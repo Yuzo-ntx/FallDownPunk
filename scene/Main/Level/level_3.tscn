@@ -12,7 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://sjntv1yutg5s" path="res://scene/Gameplay/Player_Power_Bar.tscn" id="10_erake"]
 [ext_resource type="Texture2D" uid="uid://bll2ohfnq5kt1" path="res://asset/Power-ups/bolt_gold.png" id="11_yq6rn"]
 [ext_resource type="PackedScene" uid="uid://d10pm6x7nxo4i" path="res://scene/Gameplay/Menu.tscn" id="12_8iu0s"]
-[ext_resource type="Script" uid="uid://disabl8m18a25" path="res://Script/button.gd" id="13_3804f"]
+[ext_resource type="Script" uid="uid://disabl8m18a25" path="res://Script/Main/button.gd" id="13_3804f"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_bddx0"]
 font = ExtResource("5_y3j2n")

@@ -1,6 +1,6 @@
 [gd_scene load_steps=17 format=3 uid="uid://5k5sbm4ljnxs"]
 
-[ext_resource type="Script" uid="uid://dqaxbwesqlyjw" path="res://Script/level_2.gd" id="1_ig3kt"]
+[ext_resource type="Script" uid="uid://dqaxbwesqlyjw" path="res://Script/Main/level_2.gd" id="1_ig3kt"]
 [ext_resource type="PackedScene" uid="uid://btnu5q3p58wda" path="res://scene/Player/Health/health_spawner.tscn" id="2_46x3i"]
 [ext_resource type="PackedScene" uid="uid://c25q2km7nei01" path="res://scene/Player/Spawn/character_body_2d.tscn" id="3_t2eeb"]
 [ext_resource type="Texture2D" uid="uid://sh1vb3dv0g75" path="res://asset/Backgrounds/black.png" id="4_t72ov"]
@@ -12,7 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://cet8uevnwphl7" path="res://scene/Gameplay/1_rst_power_bar.tscn" id="11_xevcd"]
 [ext_resource type="PackedScene" uid="uid://sjntv1yutg5s" path="res://scene/Gameplay/Player_Power_Bar.tscn" id="12_gws37"]
 [ext_resource type="Texture2D" uid="uid://bll2ohfnq5kt1" path="res://asset/Power-ups/bolt_gold.png" id="13_0eqi5"]
-[ext_resource type="Script" uid="uid://cnc6ykljaf55c" path="res://scene/Main/Level/button.gd" id="14_46x3i"]
+[ext_resource type="Script" uid="uid://cnc6ykljaf55c" path="res://Script/Main/button_simple.gd" id="14_46x3i"]
 [ext_resource type="PackedScene" uid="uid://d10pm6x7nxo4i" path="res://scene/Gameplay/Menu.tscn" id="14_p8tou"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_bddx0"]

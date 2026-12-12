@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://3ilmgqte3yyd"]
 
-[ext_resource type="Script" uid="uid://wrfljs4tky4j" path="res://Script/node_2d.gd" id="1_kh13n"]
+[ext_resource type="Script" uid="uid://wrfljs4tky4j" path="res://Script/Ennemie/Shooter/node_2d.gd" id="1_kh13n"]
 
 [node name="Enemy_Shooter_Spawn_lv2" type="Node2D"]
 script = ExtResource("1_kh13n")

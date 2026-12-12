@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dic2ersvwjtiw"]
 
-[ext_resource type="Script" uid="uid://c4wl50iu0ciql" path="res://scene/Ennemie/Boss/boss_final.gd" id="1_3on2q"]
+[ext_resource type="Script" uid="uid://c4wl50iu0ciql" path="res://Script/Ennemie/Boss/boss_final.gd" id="1_3on2q"]
 [ext_resource type="Texture2D" uid="uid://dukub8t68nhj3" path="res://asset/Enemies/enemyBlack4.png" id="1_dj0jl"]
 [ext_resource type="Texture2D" uid="uid://d22xvol8gfmnn" path="res://asset/Enemies/enemyBlack1.png" id="1_hvo1x"]
 [ext_resource type="Texture2D" uid="uid://bf4mh0xx47qr4" path="res://asset/Enemies/enemyBlack2.png" id="2_3on2q"]
