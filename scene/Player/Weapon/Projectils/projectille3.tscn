@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c11lqr5d4t4hm"]
 
-[ext_resource type="Script" uid="uid://2w81bchf8o0n" path="res://scene/Player/Weapon/Projectils/projectille_3.gd" id="1_agkey"]
+[ext_resource type="Script" uid="uid://2w81bchf8o0n" path="res://Script/Player/Weapon/projectille_3.gd" id="1_agkey"]
 [ext_resource type="Texture2D" uid="uid://etvko447t21y" path="res://asset/Old/laserRed05.png" id="2_dmxpm"]
 [ext_resource type="Texture2D" uid="uid://bs70n5vurwlvj" path="res://asset/Lasers/laserBlue08.png" id="3_7hu21"]
 [ext_resource type="Texture2D" uid="uid://bwhynajr8ik4t" path="res://asset/Lasers/laserRed08.png" id="3_b8fgq"]

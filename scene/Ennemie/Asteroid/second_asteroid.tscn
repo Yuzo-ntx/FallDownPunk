@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dkt711du26m5m"]
 
-[ext_resource type="Script" uid="uid://c83ul27y0yoeu" path="res://Script/second_asteroid.gd" id="1_ufj7m"]
+[ext_resource type="Script" uid="uid://c83ul27y0yoeu" path="res://Script/Ennemie/Asteroid/second_asteroid.gd" id="1_ufj7m"]
 [ext_resource type="Texture2D" uid="uid://bylwu63kvm3m0" path="res://asset/Meteors/meteorBrown_big3.png" id="3_0k5rc"]
 [ext_resource type="Texture2D" uid="uid://362f5y1h3vp8" path="res://asset/Effects/shield1.png" id="3_jdoqv"]
 [ext_resource type="Texture2D" uid="uid://db6y5wqkwxmg6" path="res://asset/Effects/shield2.png" id="4_6beci"]

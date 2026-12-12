@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ddv6d0j4ouguf"]
 
 [ext_resource type="Texture2D" uid="uid://bp0dt6feqpusj" path="res://asset/Jauge_De_Vie/path41.png" id="1_khf3x"]
-[ext_resource type="Script" uid="uid://bqptnmcdpmehe" path="res://Script/health_bar_player.gd" id="1_kqebs"]
+[ext_resource type="Script" uid="uid://bqptnmcdpmehe" path="res://Script/Gameplay/health_bar_player.gd" id="1_kqebs"]
 [ext_resource type="Texture2D" uid="uid://nqkp4nn5khml" path="res://asset/Jauge_De_Vie/path43.png" id="2_kqebs"]
 [ext_resource type="Texture2D" uid="uid://br7hw7bh2w851" path="res://asset/Jauge_De_Vie/path44.png" id="3_nlr3s"]
 [ext_resource type="Texture2D" uid="uid://ov7225r85gpk" path="res://asset/Jauge_De_Vie/path45.png" id="4_nfylt"]

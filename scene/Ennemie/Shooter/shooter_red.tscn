@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bdhxxyvn8intj"]
 
-[ext_resource type="Script" uid="uid://m3geffcchiyi" path="res://Script/shooter_red.gd" id="1_un00t"]
+[ext_resource type="Script" uid="uid://m3geffcchiyi" path="res://Script/Ennemie/Shooter/shooter_red.gd" id="1_un00t"]
 [ext_resource type="Texture2D" uid="uid://356ojgbrymo2" path="res://asset/Enemies/enemyRed1.png" id="2_un00t"]
 [ext_resource type="Texture2D" uid="uid://2k57bfflxh7d" path="res://asset/PunkSmoke/PNG/Explosion/explosion00.png" id="3_f2t6y"]
 [ext_resource type="Texture2D" uid="uid://m6nh5xnh6412" path="res://asset/Enemies/enemyRed2.png" id="3_woy24"]

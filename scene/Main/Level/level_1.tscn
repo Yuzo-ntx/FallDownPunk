@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cbjv2p3my5nfg"]
 
-[ext_resource type="Script" uid="uid://i2tlm1xs8qi4" path="res://Script/level.gd" id="1_6hklw"]
+[ext_resource type="Script" uid="uid://i2tlm1xs8qi4" path="res://Script/Main/level.gd" id="1_6hklw"]
 [ext_resource type="PackedScene" uid="uid://btnu5q3p58wda" path="res://scene/Player/Health/health_spawner.tscn" id="2_h8cuf"]
 [ext_resource type="PackedScene" uid="uid://c25q2km7nei01" path="res://scene/Player/Spawn/character_body_2d.tscn" id="3_4brj8"]
 [ext_resource type="FontFile" uid="uid://bxmsje0fjmcjc" path="res://asset/Old/kenvector_future.ttf" id="6_tqg18"]
@@ -14,7 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://dp70k32qs8m4e" path="res://GodotAssets/GUI/icon/settings_disable.png" id="13_iukr4"]
 [ext_resource type="PackedScene" uid="uid://cwgwk85rwrjwt" path="res://scene/Ennemie/Boss/Level1_Boss.tscn" id="14_g812b"]
 [ext_resource type="PackedScene" uid="uid://d10pm6x7nxo4i" path="res://scene/Gameplay/Menu.tscn" id="14_omp3x"]
-[ext_resource type="Script" uid="uid://disabl8m18a25" path="res://Script/button.gd" id="15_d7x7n"]
+[ext_resource type="Script" uid="uid://disabl8m18a25" path="res://Script/Main/button.gd" id="15_d7x7n"]
 [ext_resource type="PackedScene" uid="uid://b0kfsdisr6n2a" path="res://scene/Ennemie/Boss/boss_health.tscn" id="15_vwpq4"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_bddx0"]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://btnu5q3p58wda"]
 
-[ext_resource type="Script" uid="uid://bctlm78v678yx" path="res://Script/health_spawner.gd" id="1_gkr42"]
+[ext_resource type="Script" uid="uid://bctlm78v678yx" path="res://Script/Player/Health/health_spawner.gd" id="1_gkr42"]
 
 [node name="HealthSpawner" type="Node2D" unique_id=451088664]
 script = ExtResource("1_gkr42")

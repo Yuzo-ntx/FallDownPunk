@@ -1,7 +1,7 @@
 [gd_scene load_steps=10 format=3 uid="uid://cet8uevnwphl7"]
 
 [ext_resource type="Texture2D" uid="uid://b0k74xjfqp0kf" path="res://asset/Player_Power_Bar/path2.png" id="1_duhjh"]
-[ext_resource type="Script" uid="uid://dv2x7fmrrk67c" path="res://Script/1_rst_power_bar.gd" id="1_nxkko"]
+[ext_resource type="Script" uid="uid://dv2x7fmrrk67c" path="res://Script/Gameplay/1_rst_power_bar.gd" id="1_nxkko"]
 [ext_resource type="Texture2D" uid="uid://6kilrobops2m" path="res://asset/Player_Power_Bar/path4.png" id="2_nxkko"]
 [ext_resource type="Texture2D" uid="uid://s3pdp3kqbq2l" path="res://asset/Player_Power_Bar/path5.png" id="4_nxkko"]
 [ext_resource type="Texture2D" uid="uid://c6uiofcqwdf7k" path="res://asset/Player_Power_Bar/bg.png" id="5_fcdje"]

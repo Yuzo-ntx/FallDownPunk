@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c25q2km7nei01"]
 
-[ext_resource type="Script" uid="uid://cbxqv0uvkgn4c" path="res://Script/character_body_2d.gd" id="1_ij6vw"]
+[ext_resource type="Script" uid="uid://cbxqv0uvkgn4c" path="res://Script/Player/character_body_2d.gd" id="1_ij6vw"]
 [ext_resource type="SpriteFrames" uid="uid://6iuvrn85tcyn" path="res://scene/Player/Spawn/animation/character_body_2d.tres" id="2_tvs6y"]
 [ext_resource type="FontFile" uid="uid://bxmsje0fjmcjc" path="res://asset/Old/kenvector_future.ttf" id="3_ghijl"]
 
